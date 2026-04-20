@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.4s ease;
+    font-family: Arial, sans-serif;
+}
+
+#buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 6px;
+    color: white;
+}
+
+button:nth-child(1) { background: red; }
+button:nth-child(2) { background: green; }
+button:nth-child(3) { background: blue; }
+button:nth-child(4) { background: gold; color: black; }
+button:nth-child(5) { background: purple; }
